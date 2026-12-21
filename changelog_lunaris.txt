@@ -1,4 +1,14 @@
 # changelogs
+Lunaris 3.14 - Dubai (Moto Edge 30)
+=====================================
+2026-12-21
+- Updated Lunaris to 3.14 (Android 16, GMS Community).
+- Updated the Android security patch level to December 1, 2026.
+- Updated the fingerprint driver and recovery module list.
+- Updated Motorola Dolby components.
+- Updated BCR to version 3.12.
+- Added support for both OTA JSON field formats in the Updater.
+
 Lunaris 3.12 - Dubai (Moto Edge 30)
 =====================================
 Date: 2026-07-25
