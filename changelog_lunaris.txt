@@ -1,4 +1,12 @@
 # changelogs
+
+Lunaris 3.15 - Dubai (Moto Edge 30)
+=====================================
+2026-12-26
+- Updated Lunaris to 3.15 (Android 16, GMS Community).
+- Added an option to download updates automatically over Wi-Fi.
+- Android security patch level remains December 1, 2026.
+
 Lunaris 3.14 - Dubai (Moto Edge 30)
 =====================================
 2026-12-21
