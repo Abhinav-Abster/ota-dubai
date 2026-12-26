@@ -1,17 +1,17 @@
 {
   "response": [
     {
-      "datetime": 1797859914,
-      "filename": "Lunaris-AOSP-dubai-Community-3.14-GMS-2026122114.zip",
-      "id": "d375db1f57d6b5eae2459d5e2a96ccf711354569098a0d773ef57c232b16dd92",
+      "datetime": 1798271130,
+      "filename": "Lunaris-AOSP-dubai-Community-3.15-GMS-2026122608.zip",
+      "id": "1a2c8cde911e50984b4361042ec790787daff96792d979afa6566c5d0c969f62",
       "romtype": "COMMUNITY",
-      "size": 2597573958,
-      "url": "https://sourceforge.net/projects/lunaris-dubai/files/lunaris-dubai/LunarisAOSP-v3.14/Lunaris-AOSP-dubai-Community-3.14-GMS-2026122114.zip/download",
-      "version": "3.14",
+      "size": 2443568319,
+      "url": "https://sourceforge.net/projects/lunaris-dubai/files/lunaris-dubai/LunarisAOSP-v3.15/Lunaris-AOSP-dubai-Community-3.15-GMS-2026122608.zip/download",
+      "version": "3.15",
       "changelog": "https://raw.githubusercontent.com/Abhinav-Abster/ota-dubai/refs/heads/main/changelog_lunaris.txt",
-      "timestamp": 1797859914,
-      "sha256": "d375db1f57d6b5eae2459d5e2a96ccf711354569098a0d773ef57c232b16dd92",
-      "download": "https://sourceforge.net/projects/lunaris-dubai/files/lunaris-dubai/LunarisAOSP-v3.14/Lunaris-AOSP-dubai-Community-3.14-GMS-2026122114.zip/download",
+      "timestamp": 1798271130,
+      "sha256": "1a2c8cde911e50984b4361042ec790787daff96792d979afa6566c5d0c969f62",
+      "download": "https://sourceforge.net/projects/lunaris-dubai/files/lunaris-dubai/LunarisAOSP-v3.15/Lunaris-AOSP-dubai-Community-3.15-GMS-2026122608.zip/download",
       "buildtype": "COMMUNITY",
       "os_sdk_level": 36,
       "os_patch_level": "2026-12-01"
